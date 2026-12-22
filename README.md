@@ -25,6 +25,6 @@ Hi, I'm Kaney 👋 A second-year Software Engineering student building responsiv
 
 ## 🤝 Contact
 - GitHub: [Kaneydev](https://github.com/Kaneydev)
-- - LinkedIn: [Kaney Amsalu](https://www.linkedin.com/in/haimanotamsalu)
+- - LinkedIn: [Haimanot Amsalu](https://www.linkedin.com/in/haimanotamsalu)
 
 *Learning by building, one project at a time.* 🚀
