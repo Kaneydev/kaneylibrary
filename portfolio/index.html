@@ -1,205 +1,140 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Haimanot Amsalu (Kaney) | Aspiring Frontend Developer</title>
-  <meta name="description" content="Portfolio of Haimanot Amsalu (Kaney), a software engineering student learning frontend development.">
-  <meta property="og:title" content="Haimanot Amsalu (Kaney) | Aspiring Frontend Developer">
-  <meta property="og:description" content="Software engineering student building clean, responsive websites.">
+  <title>Haimanot Amsalu (Kaney) | Frontend Developer for Small Business Websites</title>
+  <meta name="description" content="Kaney builds fast, mobile-friendly landing pages, forms and simple web apps. Software engineering student, open to freelance work.">
+  <meta property="og:title" content="Haimanot Amsalu (Kaney) | Frontend Developer">
+  <meta property="og:description" content="Fast, mobile-friendly websites for small businesses.">
   <meta property="og:image" content="https://kaneydev.github.io/kaneylibrary/portfolio/images/profile.jpg">
   <meta property="og:url" content="https://kaneydev.github.io/kaneylibrary/portfolio/">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-
-  <!-- NAV -->
   <header class="nav">
-    <a href="#home" class="logo">Haimanot Amsalu</a>
-    <nav aria-label="Main">
+    <a href="#home" class="logo">Kaney<span>.</span></a>
+    <button id="menu-btn" class="icon-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <a href="#projects">Work</a>
+      <a href="#services">Services</a>
       <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#journey">Journey</a>
-      <a href="#certificates">Achievements</a>
-      <a href="#contact">Contact</a>
+      <a href="#brief">Start a project</a>
     </nav>
+    <button id="theme-btn" class="icon-btn" aria-label="Switch light or dark theme">◐</button>
   </header>
 
   <main>
-
-    <!-- HERO -->
-    <section id="home" class="hero">
-      <figure class="hero-photo">
-        <img
-          src="images/profile.jpg"
-          alt="Portrait of Haimanot Amsalu"
-          width="400" height="400"
-          fetchpriority="high"
-          decoding="async">
-      </figure>
-
-      <div class="hero-text">
-        <p class="eyebrow">Software Engineering Student</p>
-        <h1>Hi, I'm <span class="accent">Haimanot Amsalu(Kaney)</span></h1>
-        <h2>Aspiring Frontend Developer</h2>
-
-        <p class="lead">I'm a second-year software engineering student building clean, responsive websites with HTML and CSS. I've completed my core CSS layout and Responsive Web Design learning, and I'm now moving into JavaScript while learning Git, GitHub, and deployment. I'm documenting every step of the journey.</p>
-
+    <section id="home" class="hero wrap">
+      <div>
+        <p class="status">Open for small freelance projects</p>
+        <h1>Websites that work well on the phone your customers use.</h1>
+        <p class="lead">I'm Haimanot Amsalu (Kaney), a second-year software engineering student. I build landing pages, forms and simple web apps with HTML, CSS and JavaScript.</p>
         <div class="buttons">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="#contact" class="btn btn-outline">Contact Me</a>
+          <a href="#brief" class="btn primary">Start a project</a>
+          <a href="#projects" class="btn">See my work</a>
         </div>
       </div>
+      <img class="photo" src="images/profile.jpg" alt="Portrait of Haimanot Amsalu" width="400" height="400">
     </section>
 
-    <!-- ABOUT -->
-    <section id="about" class="section">
-      <h2 class="section-title">About</h2>
-      <div class="grid-3">
-        <article class="card">
-          <h3>Who I am</h3>
-          <p>I'm a second-year software engineering student who enjoys turning ideas into working interfaces.</p>
-        </article>
-        <article class="card">
-          <h3>What I'm learning</h3>
-          <p>JavaScript, along with Git/GitHub version control and deployment.</p>
-        </article>
-        <article class="card">
-          <h3>Where I'm headed</h3>
-          <p>Freelance frontend work first, then full-stack, and eventually building AI-powered products.</p>
-        </article>
+    <section id="projects" class="wrap">
+      <h2>Work</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="app" aria-pressed="false">Web app</button>
+        <button data-filter="landing" aria-pressed="false">Landing pages</button>
+        <button data-filter="form" aria-pressed="false">Forms</button>
       </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills" class="section">
-      <h2 class="section-title">Skills</h2>
-      <ul class="skills">
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>Flexbox</li>
-        <li>CSS Grid</li>
-        <li>Responsive Web Design</li>
-        <li>JavaScript Fundamentals</li>
-      </ul>
-      <p class="muted">Currently learning: JavaScript, Git, GitHub, version control and deployment.</p>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="section">
-      <h2 class="section-title">Projects</h2>
-      <div class="grid-3">
-        
-        <article class="card">
-          <h3>KaneyVault</h3>
-          <p>Offline-first personal productivity workspace.<br>Built with:</p>
-          <p class="tags">HTML • CSS • JavaScript • IndexedDB and Service Workers</p>
-          <h4>Key highlights</h4>
-          <ul>
-            <li>Installable Progressive Web App.</li>
-            <li>Offline access to saved resources.</li>
-            <li>Persistent local data storage.</li>
-            <li>Notes, code snippets and learning tracker.</li>
-          </ul>
-          <div class="links">
-            <a href="https://kaneydev.github.io/kaneyvault/">Live Demo</a>
-            <a href="https://github.com/Kaneydev/kaneyvault">GitHub Repository</a>
-              </div>
-            </article>
-        
-        <article class="card">
-          <h3>Landing Page 1</h3>
-          <p>A responsive landing page built with semantic HTML and CSS.</p>
-          <p class="tags">HTML · CSS · Responsive</p>
-          <div class="links">
-            <a href="landing-page-one/index.html" target="_blank" rel="noopener">Live Demo</a>
-            <a href="https://github.com/Kaneydev/kaneylibrary" target="_blank" rel="noopener noreferrer">Code</a>
+      <div class="grid">
+        <article class="card project featured" data-type="app">
+          <img src="images/kaneyvault.jpg" alt="KaneyVault home screen" width="1200" height="750" loading="lazy">
+          <div class="body">
+            <h3>KaneyVault</h3>
+            <p><strong>Problem:</strong> unreliable internet makes it hard to reach study material.<br>
+               <strong>Solution:</strong> an installable app that keeps notes, snippets and learning progress on your device, with backup export.</p>
+            <p class="tags">JavaScript · IndexedDB · Service Worker · PWA · built with AI support</p>
+            <p class="links"><a href="https://kaneydev.github.io/kaneyvault/">Live app</a><a href="https://github.com/Kaneydev/kaneyvault">Code</a></p>
           </div>
         </article>
-
-        <article class="card">
-          <h3>Landing Page 2</h3>
-          <p>A second landing page focused on layout with Flexbox and Grid.</p>
-          <p class="tags">HTML · CSS · Grid</p>
-          <div class="links">
-            <a href="landing-page-two/index.html" target="_blank" rel="noopener">Live Demo</a>
-            <a href="https://github.com/Kaneydev/kaneylibrary" target="_blank" rel="noopener noreferrer">Code</a>
+        <article class="card project" data-type="landing">
+          <img src="images/landing-one.jpg" alt="StudyPlan Organizer landing page" width="1200" height="750" loading="lazy">
+          <div class="body">
+            <h3>StudyPlan Organizer</h3>
+            <p>Demo product landing page with features, pricing and a waiting-list section.</p>
+            <p class="tags">HTML · CSS · Responsive</p>
+            <p class="links"><a href="landing-page-one/">Live demo</a><a href="https://github.com/Kaneydev/kaneylibrary/tree/main/portfolio/landing-page-one">Code</a></p>
           </div>
         </article>
-
-        <article class="card">
-          <h3>Kaney Survey Form</h3>
-          <p>An HTML survey form to collect feedback from friends.</p>
-          <p class="tags">HTML · Forms</p>
-          <div class="links">
-            <a href="survey-form/index.html" target="_blank" rel="noopener">Live Demo</a>
-            <a href="https://github.com/Kaneydev/kaneylibrary" target="_blank" rel="noopener noreferrer">Code</a>
+        <article class="card project" data-type="landing">
+          <img src="images/landing-two.jpg" alt="Lilita Hotel landing page" width="1200" height="750" loading="lazy">
+          <div class="body">
+            <h3>Lilita Hotel</h3>
+            <p>Demo site for a local hotel: menu, gallery, hours and location.</p>
+            <p class="tags">HTML · CSS Grid</p>
+            <p class="links"><a href="landing-page-two/">Live demo</a><a href="https://github.com/Kaneydev/kaneylibrary/tree/main/portfolio/landing-page-two">Code</a></p>
+          </div>
+        </article>
+        <article class="card project" data-type="form">
+          <img src="images/survey.jpg" alt="Kaney survey form" width="1200" height="750" loading="lazy">
+          <div class="body">
+            <h3>Survey Form</h3>
+            <p>Accessible form with validation, ratings and consent.</p>
+            <p class="tags">HTML · CSS · Forms</p>
+            <p class="links"><a href="survey-form/">Live demo</a><a href="https://github.com/Kaneydev/kaneylibrary/tree/main/portfolio/survey-form">Code</a></p>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- LEARNING JOURNEY -->
-    <section id="journey" class="section">
-      <h2 class="section-title">Learning Journey</h2>
-      <ol class="timeline">
-        <li class="done">
-          <strong>HTML</strong>
-          Fundamentals and practical projects
-        </li>
-        <li class="done">
-          <strong>CSS3 &amp; Flexbox</strong>
-          Styling and layout techniques
-        </li>
-        <li class="done">
-          <strong>CSS Grid &amp; Responsive Design</strong>
-          Responsive layouts and cross-screen design
-        </li>
-        <li class="current">
-          <strong>JavaScript</strong>
-          Programming fundamentals and interactivity
-        </li>
-        <li class="current">
-          <strong>Git, GitHub &amp; Deployment</strong>
-          Learning version control and publishing projects
-        </li>
-        <li>
-          <strong>React</strong>
-          Planned after building a solid JavaScript foundation
-        </li>
+    <section id="services" class="wrap">
+      <h2>What I can build for you</h2>
+      <div class="grid three">
+        <article class="card body"><h3>Business landing page</h3><p>One page showing what you offer, your prices, hours, location and how to reach you.</p></article>
+        <article class="card body"><h3>Online forms</h3><p>Registration, order or feedback forms that are easy to fill in on a phone.</p></article>
+        <article class="card body"><h3>Website refresh</h3><p>Make an old or desktop-only page readable and tidy on mobile.</p></article>
+      </div>
+      <ol class="steps">
+        <li><strong>Talk</strong> We agree on the goal, pages, price and date.</li>
+        <li><strong>Draft</strong> You see a first version early and give feedback.</li>
+        <li><strong>Launch</strong> I publish it and show you how to request changes.</li>
       </ol>
     </section>
 
-    <!-- CERTIFICATES & ACHIEVEMENTS -->
-    <section id="certificates" class="section">
-      <h2 class="section-title">Certificates &amp; Achievements</h2>
-      <article class="card">
-        <h3>Responsive Web Design V9 (New)</h3>
-        <p>freeCodeCamp — completed coursework and projects covering HTML, CSS, and responsive web design.</p>
-        <div class="links">
-          <a href="https://freecodecamp.org/certification/haimanotamsalu/responsive-web-design-v9"
-             target="_blank" rel="noopener noreferrer">View Certificate</a>
+    <section id="about" class="wrap">
+      <h2>About</h2>
+      <p class="lead">I learn by shipping. I use AI tools to move faster, and I test and study what they produce before I deliver it.</p>
+      <ul class="chips">
+        <li>HTML5</li><li>CSS3</li><li>Flexbox</li><li>CSS Grid</li><li>Responsive design</li><li>Git &amp; GitHub Pages</li><li class="learning">JavaScript (learning)</li><li class="learning">React (next)</li>
+      </ul>
+      <p><a href="https://freecodecamp.org/certification/haimanotamsalu/responsive-web-design-v9">freeCodeCamp Responsive Web Design certification</a> · 96% · Oct 2026</p>
+    </section>
+
+    <section id="brief" class="wrap">
+      <h2>Start a project</h2>
+      <p class="lead">Pick what you need. I'll turn it into a message you can send.</p>
+      <form id="brief-form" class="card body">
+        <label>Your name <input name="client" autocomplete="name" required></label>
+        <label>I need
+          <select name="type">
+            <option>a business landing page</option>
+            <option>an online form</option>
+            <option>a website refresh</option>
+            <option>something else</option>
+          </select>
+        </label>
+        <label>Tell me about it <textarea name="details" rows="4" required></textarea></label>
+        <div class="buttons">
+          <button type="submit" class="btn primary">Open in email</button>
+          <button type="button" id="copy-btn" class="btn">Copy message</button>
         </div>
-      </article>
+        <p id="brief-status" role="status"></p>
+      </form>
+      <p class="links"><a href="mailto:kaneams16@gmail.com">kaneams16@gmail.com</a><a href="https://linkedin.com/in/haimanotamsalu">LinkedIn</a><a href="https://github.com/Kaneydev">GitHub</a><a href="https://t.me/kaneyBuilds">Kaney Builds on Telegram</a></p>
     </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section">
-      <h2 class="section-title">Contact Me</h2>
-      <p class="lead">Open to learning opportunities and small freelance projects.</p>
-      <div class="buttons">
-        <a class="btn btn-outline" href="https://github.com/Kaneydev" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="btn btn-outline" href="https://linkedin.com/in/haimanotamsalu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="btn btn-primary" href="mailto:kaneams16@gmail.com">Email</a>
-      </div>
-    </section>
-
   </main>
 
-  <footer class="footer">
-    <p>&copy; 2026 Haimanot Amsalu (Kaney). Built with HTML &amp; CSS.</p>
-  </footer>
-
+  <footer class="wrap"><p>© 2026 Haimanot Amsalu (Kaney). Built with HTML, CSS and JavaScript, with AI support.</p></footer>
 </body>
 </html>

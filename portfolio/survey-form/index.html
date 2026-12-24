@@ -15,13 +15,11 @@
     </header>
 
     
-   <!--
-    <form action="https://api.web3forms.com/submit" method="POST" id="survey-form">
+       <form action="https://api.web3forms.com/submit" method="POST" id="survey-form">
       <input type="hidden" name="access_key" value="MY_KEY" />
       <input type="hidden" name="subject" value="New Kaney survey response" />
       <input type="hidden" name="from_name" value="kaney Survey Form" />
-      <input type="checkbox" class="botcheck" name="botcheck" tabindex="-1" autocomplete="off" /> 
-    -->
+      <input type="checkbox" class="botcheck" name="botcheck" tabindex="-1" autocomplete="off" />
 
       <fieldset>
         <legend>Personal Information</legend>
@@ -115,5 +113,15 @@
 
     <footer><p>&copy; 2026 Kaney. Built by Kaney with HTML5 &amp; CSS3</footer>
   </div>
+  <script>
+    // Until a real Web3Forms key replaces MY_KEY, tell the visitor nothing was sent
+    const form = document.querySelector('#survey-form');
+    form.addEventListener('submit', (event) => {
+      if (form.access_key.value === 'MY_KEY') {
+        event.preventDefault();
+        alert('Demo mode: your answers were not sent.');
+      }
+    });
+  </script>
 </body>
 </html>
