@@ -40,7 +40,7 @@ h2 { font-size:clamp(1.6rem,5vw,2.2rem); margin-bottom:1.25rem; }
 .body { padding:1.25rem; }
 .card p { color:var(--muted); margin-top:.5rem; }
 .card .tags { font-size:.85rem; color:var(--accent); }
-.links { display:flex; flex-wrap:wrap; gap:1.25rem; margin-top:1rem; font-weight:600; }
+.links { display:flex; flex-wrap:wrap; gap:1.25rem; margin-top:1rem; font-weight:600;text-decoration:none;}
 
 .steps { list-style:none; display:grid; gap:1rem; margin-top:2rem; counter-reset:step; }
 .steps li { counter-increment:step; border-top:3px solid var(--accent); padding-top:.75rem; color:var(--muted); }
