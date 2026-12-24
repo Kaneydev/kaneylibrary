@@ -3,7 +3,7 @@
 Hi, I'm Kaney 👋 A second-year Software Engineering student building responsive websites with HTML and CSS, currently moving into JavaScript.
 
 ## 🌐 Live Portfolio
-**[View my portfolio](https://kaneydev.github.io/kaneylibrary/portfolio/)**
+**[View my portfolio](https://kaney.vercel.app)**
 
 ## 📂 Projects
 | Project | What it shows | Live |
